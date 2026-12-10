@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Brian Nguyen portfolio</title>
-<meta name="claude:search" content="Interactive developer portfolio for Brian Nguyen, a back-end developer and computer science student. The first screen is a drivable 3D neon beach town at sunset, in the spirit of open-world driving games, where each building is a project or job. Below it is the full resume with a resume PDF viewer, a six-star GitHub activity meter, and four playable demos: encrypted chat, a shot tracker, a job posting matcher and a card puzzle.">
+<meta name="description" content="Portfolio of Brian Nguyen, a back-end developer and Computer Science student in Kitchener-Waterloo. Drive through the projects in a 3D neon beach town, or read the resume.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap">
@@ -67,7 +67,7 @@ button,input,textarea{font:inherit;color:inherit}
 .cv[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}.cv::backdrop{background:#12051fd9}
 .cv .bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px 10px 18px}.cv h2{font-size:22px;margin-right:auto}.cv .btn{min-height:44px;padding:0 15px;font-size:17px}
 .cv .msg2{flex-basis:100%;font-size:16px}.cv .msg2:empty{display:none}
-.sheetv{overflow:auto;background:#fff;overscroll-behavior:contain}.sheetv>div{position:relative}.sheetv img{display:block;width:100%;height:auto}.sheetv a{position:absolute;top:7.4%;height:2.4%}
+.sheetv{overflow:auto;background:#fff;overscroll-behavior:contain}.sheetv>div{position:relative}.sheetv img{display:block;width:100%;height:auto}.sheetv a{position:absolute;top:7.1%;height:2.4%}
 @media(max-width:600px){.sheetv>div{width:720px}.cv h2{position:absolute;clip-path:inset(50%)}.cv .bar{padding:10px;justify-content:space-between}.cv .btn{padding:0 13px}}
 /* heads-up display */
 .hud{position:absolute;inset:0;pointer-events:none;font-family:var(--cond);font-weight:700}
@@ -102,7 +102,7 @@ button,input,textarea{font:inherit;color:inherit}
 </style>
 
 <nav class="nav" id="nav" aria-label="Main">
-  <a href="#top">Brian Nguyen</a><a href="#work">Projects</a><a class="opt" href="#experience">Experience</a><a class="opt" href="#skills">Skills</a><a href="/_blob/c7fb68ea0f0cac74b43016e445124edb" target="_blank" rel="noopener" data-resume>Resume</a><a href="#contact">Contact</a>
+  <a href="#top">Brian Nguyen</a><a href="#work">Projects</a><a class="opt" href="#experience">Experience</a><a class="opt" href="#skills">Skills</a><a href="Brian_Resume.pdf" target="_blank" rel="noopener" data-resume>Resume</a><a href="#contact">Contact</a>
 </nav>
 
 <header class="stage" id="top">
@@ -112,7 +112,7 @@ button,input,textarea{font:inherit;color:inherit}
     <a class="heat" id="heat" href="https://github.com/nguyennb12" target="_blank" rel="noopener"><span class="pill"><b>GITHUB HEAT</b><span id="stars" aria-hidden="true"></span></span><small id="heatT"></small></a>
     <div class="intro">
       <p>Back-end developer in Kitchener-Waterloo, studying Computer Science (Honours) with a Big Data major. Drive through the projects and jobs, or scroll down for the short version.</p>
-      <div class="row"><button class="btn" id="go" type="button">Start driving</button><a class="btn alt" href="/_blob/c7fb68ea0f0cac74b43016e445124edb" target="_blank" rel="noopener" data-resume>Open resume PDF</a></div>
+      <div class="row"><button class="btn" id="go" type="button">Start driving</button><a class="btn alt" href="Brian_Resume.pdf" target="_blank" rel="noopener" data-resume>Open resume PDF</a></div>
     </div>
     <div class="hud" id="hud" hidden>
       <div class="count" id="count"></div>
@@ -228,7 +228,7 @@ button,input,textarea{font:inherit;color:inherit}
   <ul class="pts"><li>Upload a resume and a job posting, and get a tailored version built to pass applicant tracking systems.</li><li>Pulls the requirements out of the posting as a checklist, so you confirm what you can really do and nothing gets made up.</li><li>Scores the resume before and after, from a FastAPI back end with a React front end.</li></ul>
   <p class="stack">Python, FastAPI, LLM integration, structured outputs, React</p></div>
   <div class="demo"><label for="jd">Hiring? Paste your job posting</label><textarea id="jd" spellcheck="false">Back-end developer co-op (sample posting). You will build REST APIs in Python with FastAPI or Django, design PostgreSQL schemas, and package services with Docker. Experience with AWS, CI/CD and Git is expected. Kafka or Kubernetes is a plus. You will work in an Agile team and write automated tests.</textarea>
-  <p class="score" id="jS"></p><div class="match"><div><b>On Brian's resume</b><div class="chips" id="jY"></div></div><div><b>Not on it</b><div class="chips no" id="jN"></div></div></div>
+  <p class="score" id="jS"></p><div class="match"><div><b>Brian has it</b><div class="chips" id="jY"></div></div><div><b>Not listed here</b><div class="chips no" id="jN"></div></div></div>
   <p class="note">A keyword match that runs in this page, so nothing you paste leaves your browser.</p></div>
 </div></article>
 
@@ -299,13 +299,13 @@ button.card{cursor:pointer}button.card:hover{transform:translateY(-4px)}button.c
 </style>
 <section class="end band" id="contact" style="padding-left:0;padding-right:0"><div style="padding:0 max(5vw,16px)"><div class="in"><h2>Wanted: one co-op for Fall 2027</h2>
   <p class="lead">September to December 2027, then full-time from January 2028. Back-end, cloud or DevOps work. Reach me at <a href="mailto:nguyennbrian123@gmail.com">nguyennbrian123@gmail.com</a>.</p>
-  <div class="links" id="links"><button class="btn" type="button" id="copy">Copy email address</button><a class="btn alt" href="/_blob/c7fb68ea0f0cac74b43016e445124edb" target="_blank" rel="noopener" data-resume>Resume PDF</a><a class="btn alt" href="https://linkedin.com/in/brian-pnguyen">LinkedIn</a><a class="btn alt" href="https://github.com/nguyennb12">GitHub</a><a class="btn alt" href="https://nguyennb-tech.dev">Current site</a></div></div></div>
+  <div class="links" id="links"><button class="btn" type="button" id="copy">Copy email address</button><a class="btn alt" href="Brian_Resume.pdf" target="_blank" rel="noopener" data-resume>Resume PDF</a><a class="btn alt" href="https://linkedin.com/in/brian-pnguyen">LinkedIn</a><a class="btn alt" href="https://github.com/nguyennb12">GitHub</a><a class="btn alt" href="https://nguyennb-tech.dev">Current site</a></div></div></div>
   <svg class="town" id="town" viewBox="0 0 1440 270" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
 </section>
 <footer class="foot"><span>Brian Nguyen, Kitchener-Waterloo</span><span>An original world, drawn entirely in code. Not affiliated with any game studio.</span></footer>
 
-<dialog class="cv" id="cv" aria-labelledby="cvT"><div class="bar"><h2 id="cvT">Resume</h2><a class="btn" id="cvO" href="/_blob/c7fb68ea0f0cac74b43016e445124edb" target="_blank" rel="noopener">Open in new tab</a><a class="btn alt" id="cvD" href="/_blob/c7fb68ea0f0cac74b43016e445124edb" download="Brian_Nguyen_Resume.pdf">Download PDF</a><button class="btn alt" type="button" id="cvX">Close</button><p class="msg2" id="cvM" role="status"></p></div>
-<div class="sheetv" tabindex="0" aria-label="Resume page"><div><img src="resume.svg" width="612" height="792" loading="lazy" alt="One-page resume for Brian Nguyen. It covers the same skills, education, experience and projects written out on this page."><a style="left:25.8%;width:21%" href="mailto:nguyennbrian123@gmail.com" aria-label="Email nguyennbrian123@gmail.com"></a><a style="left:48%;width:17.6%" href="https://github.com/nguyennb12" target="_blank" rel="noopener" aria-label="GitHub"></a><a style="left:66.7%;width:22.5%" href="https://linkedin.com/in/brian-pnguyen" target="_blank" rel="noopener" aria-label="LinkedIn"></a></div></div></dialog>
+<dialog class="cv" id="cv" aria-labelledby="cvT"><div class="bar"><h2 id="cvT">Resume</h2><a class="btn" id="cvO" href="Brian_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a><a class="btn alt" id="cvD" href="Brian_Resume.pdf" download="Brian_Nguyen_Resume.pdf">Download PDF</a><button class="btn alt" type="button" id="cvX">Close</button><p class="msg2" id="cvM" role="status"></p></div>
+<div class="sheetv" tabindex="0" aria-label="Resume page"><div><img src="resume.svg" width="612" height="792" loading="lazy" alt="One-page resume for Brian Nguyen. It covers the skills, education, experience and projects written out on this page."><a style="left:5.7%;width:22.9%" href="mailto:nguyennbrian123@gmail.com" aria-label="Email nguyennbrian123@gmail.com"></a><a style="left:29.9%;width:19.1%" href="https://github.com/nguyennb12" target="_blank" rel="noopener" aria-label="GitHub"></a><a style="left:50.4%;width:24.6%" href="https://linkedin.com/in/brian-pnguyen" target="_blank" rel="noopener" aria-label="LinkedIn"></a></div></div></dialog>
 
 <script>
 { // ---------- page: nav, contact, project demos ----------
@@ -313,7 +313,7 @@ const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>
 const navObs=new IntersectionObserver(e=>$('nav').classList.toggle('solid',!e[0].isIntersecting),{rootMargin:'-70px 0px 0px 0px',threshold:.12});navObs.observe($('top'));
 $('copy').onclick=async()=>{let t='Copied';try{await navigator.clipboard.writeText('nguyennbrian123@gmail.com')}catch(e){t='Select the address above to copy it'}$('copy').textContent=t;setTimeout(()=>$('copy').textContent='Copy email address',2200)};
 // resume PDF: opens over the page, with the real file one press away
-const cv_=$('cv'),PDF='/_blob/c7fb68ea0f0cac74b43016e445124edb',inClaude=!!(window.claude&&window.claude.use);let saver=null,pdf=null;
+const cv_=$('cv'),PDF='Brian_Resume.pdf',inClaude=!!(window.claude&&window.claude.use);let saver=null,pdf=null;
 if(inClaude)window.claude.use('downloads').then(d=>saver=d).catch(()=>{});
 window.openResume=()=>{$('cvM').textContent='';if(!cv_.open)cv_.showModal();if(inClaude&&!pdf)fetch(PDF).then(r=>r.ok?r.blob():null).then(b=>pdf=b).catch(()=>{})};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-resume]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||!cv_.showModal)return;e.preventDefault();window.openResume()});
